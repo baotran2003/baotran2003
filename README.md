@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Bao Tran</h1>
-<h3 align="center">I am a backend developer with a passion for developing high-quality products.</h3>
+<h3 align="center">I am a backend developer </h3>
 
 <img align="right" alt="Coding" width="350" src ="https://i.makeagif.com/media/4-05-2022/FvBVst.gif">
 
